@@ -1,0 +1,6 @@
+project_id       = "migration-467508"
+region           = "us-central1"
+zone             = "us-central1-a"
+network_name     = "mig-vpc"
+subnet_name      = "mig-subnet"
+credentials_file = "migration-467508-4793930106d7.json"
